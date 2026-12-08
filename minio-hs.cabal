@@ -114,9 +114,9 @@ common base-settings
                      , case-insensitive >= 1.2
                      , conduit >= 1.3
                      , conduit-extra >= 1.3
+                     , crypton >= 1.1
+                     , crypton-conduit >= 0.3
                      , crypton-connection
-                     , cryptonite >= 0.25
-                     , cryptonite-conduit >= 0.2
                      , data-default-class
                      , digest >= 0.0.1
                      , directory
@@ -126,8 +126,8 @@ common base-settings
                      , http-conduit >= 2.3
                      , http-types >= 0.12
                      , ini
-                     , memory >= 0.14
                      , network-uri
+                     , ram >= 0.20.1
                      , resourcet >= 1.2
                      , retry
                      , text >= 1.2
